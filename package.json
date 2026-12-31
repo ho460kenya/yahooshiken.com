@@ -8,6 +8,10 @@
   "engines": {
     "node": "^26.15.1"
   },
+  "resolutions": {
+    "@babel/runtime": "7.29.20",
+    "reload/ws": "8.23.4"
+  },
   "scripts": {
     "d": "yarn dev",
     "dev": "yarn dev:copy && run-p dev:reload dev:watch",
